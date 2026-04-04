@@ -94,7 +94,7 @@ SquareMatrix SquareMatrix::pow(int exponent) const {
     for (int exp = exponent; exp > 0; exp >>= 1) {
         if (exp & 1) {
             Matrix temp = result * base;
-            result = SquareMatrix(temp);  // Теперь работает, т.к. конструктор explicit
+            result = SquareMatrix(temp);
         }
         Matrix temp = base * base;
         base = SquareMatrix(temp);
