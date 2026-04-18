@@ -21,21 +21,13 @@ public:
     Matrix(const Matrix& other);
     // Деструктор
     ~Matrix();
-    // Оператор присваивания
     Matrix& operator=(const Matrix& other);
-    // Сложение матриц
     Matrix operator+(const Matrix& other) const;
-    // Вычитание матриц
     Matrix operator-(const Matrix& other) const;
-    // Умножение матрицы на число
     Matrix operator*(int scalar) const;
-    // Умножение матриц
     Matrix operator*(const Matrix& other) const;
-    // Сравнение на равенство
     bool operator==(const Matrix& other) const;
-    // Ввод из потока
     friend std::istream& operator>>(std::istream& is, Matrix& mat);
-    // Вывод в поток
     friend std::ostream& operator<<(std::ostream& os, const Matrix& mat);
     // Метод для получения максимального элемента
     int getMax() const;

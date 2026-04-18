@@ -13,11 +13,8 @@ public:
     SquareMatrix(const SquareMatrix& other);
     // Конструктор из Matrix (проверяет квадратность)
     explicit SquareMatrix(const Matrix& other);
-    // Оператор присваивания
     SquareMatrix& operator=(const SquareMatrix& other);
-    // Вычисление определителя
     int determinant() const;
-    // Проверка симметричности
     bool isSymmetric() const;
     // Возведение в степень (целая неотрицательная)
     SquareMatrix pow(int exponent) const;
